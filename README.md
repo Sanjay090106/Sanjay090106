@@ -81,11 +81,6 @@ I am a Full Stack Developer specializing in the MERN stack, passionate about bui
 
 ---
 
-### 📊 Activity Overview
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=sanjay090106&theme=tokyo-night&hide_border=true)
-
----
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/Sanjay090106/github-contribution-grid-snake/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
